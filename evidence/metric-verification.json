@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "historical_matrices_checked": 3,
+  "zero_denominator_edge_case": "pass",
+  "models_trained": false,
+  "scope": "Original metric code against stored aggregate counts using a Spark-result stub; no model or preprocessing validation"
+}

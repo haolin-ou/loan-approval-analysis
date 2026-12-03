@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.tmp/
+loan_csv/
+*.zip
+.ipynb_checkpoints/
+spark-warehouse/

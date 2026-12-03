@@ -1,0 +1,53 @@
+{
+  "checked_at_utc": "2026-12-02T11:58:53.770408+00:00",
+  "source_notebook_sha256": "11ed55d46b7958bdaad78d297cf7d9ffc861e4e123157da961f651d520068202",
+  "source_cell_index": 24,
+  "scope": "Arithmetic recomputation from saved historical confusion matrices; models were NOT retrained or rerun.",
+  "results": [
+    {
+      "model": "Logistic Regression",
+      "tn": 14,
+      "fp": 32,
+      "fn": 1,
+      "tp": 119,
+      "test_rows": 166,
+      "accuracy": 0.8012048192771084,
+      "precision_y": 0.7880794701986755,
+      "recall_y": 0.9916666666666667,
+      "f1_y": 0.8782287822878229,
+      "balanced_accuracy": 0.6480072463768116
+    },
+    {
+      "model": "Decision Tree",
+      "tn": 13,
+      "fp": 33,
+      "fn": 4,
+      "tp": 116,
+      "test_rows": 166,
+      "accuracy": 0.7771084337349398,
+      "precision_y": 0.7785234899328859,
+      "recall_y": 0.9666666666666667,
+      "f1_y": 0.862453531598513,
+      "balanced_accuracy": 0.6246376811594203
+    },
+    {
+      "model": "Multilayer Perceptron",
+      "tn": 18,
+      "fp": 28,
+      "fn": 10,
+      "tp": 110,
+      "test_rows": 166,
+      "accuracy": 0.7710843373493976,
+      "precision_y": 0.7971014492753623,
+      "recall_y": 0.9166666666666666,
+      "f1_y": 0.8527131782945736,
+      "balanced_accuracy": 0.6539855072463768
+    }
+  ],
+  "limitations": [
+    "One saved split, 166 test rows; no uncertainty or repeated-split evaluation.",
+    "Model recommendation uses this test set, so a separate holdout is required for unbiased final selection assessment.",
+    "Target is historical approval, not loan default or creditworthiness.",
+    "Raw applicant rows and identifiers are excluded."
+  ]
+}
